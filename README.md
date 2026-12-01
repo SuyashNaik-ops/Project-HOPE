@@ -4,7 +4,7 @@ It combines an AI-powered conversational companion with mood tracking, journalin
 
 "A little hope can make a big difference." 🌱
 ✨Features
-🤖 HOPE AI
+🤖 HOPE AI:
 
 An AI-powered conversational companion integrated with the Google Gemini API to provide supportive and empathetic responses.
 
